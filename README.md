@@ -1,5 +1,7 @@
 # intune-autopilot-toolkit
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Toolkit for managing Microsoft Intune enrollments and Windows Autopilot deployments.
 
 ## Contents
